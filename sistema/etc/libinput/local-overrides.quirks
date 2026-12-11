@@ -1,0 +1,8 @@
+# El driver applespi informa el teclado interno con fabricante 0000 y la regla
+# de libinput (05AC) no lo reconoce. Al marcarlo como interno, el trackpad se
+# desactiva mientras se escribe.
+[Apple SPI Keyboard interno]
+MatchUdevType=keyboard
+MatchBus=spi
+MatchName=Apple SPI Keyboard
+AttrKeyboardIntegration=internal
